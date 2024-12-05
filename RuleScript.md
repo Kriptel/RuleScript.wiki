@@ -1,4 +1,6 @@
-### function **new**(?`interp`:*RuleScriptInterp*, ?`parser`:*Parser*)
+### func `new`
+
+> function **new**(?`interp`:*RuleScriptInterp*, ?`parser`:*Parser*)
 
 ```haxe
 script = new RuleScript(new RuleScriptInterp(), new HxParser());
@@ -7,11 +9,15 @@ script = new RuleScript(new RuleScriptInterp(), new HxParser());
 
 - `parser` - parser to be used, when calling the `execute`/`tryExecute` function with a string as the first argument. Parsers from [RuleParsers](https://github.com/Kriptel/RuleParsers) can also be used as an argument
 
-### function **execute**(`code`:*StringOrExpr*):*Dynamic*
+### func `execute`
+> function **execute**(`code`:*StringOrExpr*):*Dynamic*
 
 - `code` - сan be a *string* or hscript.Expr.
 
-### var superInstance:*Dynamic*
+### var `superInstance`
+
+> var superInstance:*Dynamic*
+
 > source
 ```haxe
 script.superInstance = obj; // obj with `x(default,set):float` field.
